@@ -1,0 +1,18 @@
+{
+  "description": "Zero search pointers: on each prompt, ask the bundled Zero MCP server for up to five matching Zero titles (pointers only, no bodies). Quiet on trivial prompts, weak matches, errors and timeouts. Turn off per person in Zero Settings.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:zero:z",
+            "tool": "search_pointers",
+            "input": { "prompt": "${prompt}", "format": "claude_code_hook" },
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

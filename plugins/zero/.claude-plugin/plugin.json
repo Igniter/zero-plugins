@@ -1,0 +1,14 @@
+{
+  "name": "zero",
+  "version": "0.1.9",
+  "description": "Use Zero contexts, plans, issues, rooms, and knowledge through the authenticated Zero MCP server.",
+  "author": {
+    "name": "Igniter Incorporated",
+    "email": "admin@igniter.com",
+    "url": "https://zero.ps"
+  },
+  "homepage": "https://zero.ps/connect",
+  "repository": "https://github.com/Igniter/zero-plugins",
+  "license": "UNLICENSED",
+  "keywords": ["zero", "coordination", "mcp", "knowledge"]
+}

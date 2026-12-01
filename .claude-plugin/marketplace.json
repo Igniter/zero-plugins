@@ -1,0 +1,17 @@
+{
+  "name": "zero-plugins",
+  "owner": {
+    "name": "Igniter Incorporated",
+    "email": "admin@igniter.com"
+  },
+  "metadata": {
+    "description": "Zero integrations for shared contexts, plans, issues, rooms, and knowledge."
+  },
+  "plugins": [
+    {
+      "name": "zero",
+      "source": "./plugins/zero",
+      "description": "Zero MCP access with automatic context routing and the /zero:zero skill."
+    }
+  ]
+}

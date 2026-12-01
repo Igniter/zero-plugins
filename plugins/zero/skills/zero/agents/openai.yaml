@@ -1,0 +1,13 @@
+interface:
+  display_name: "Zero"
+  short_description: "Route Zero work through the Zero MCP"
+  default_prompt: "Use $zero to orient in Zero."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "z"
+      description: "Zero MCP server"
+      transport: "streamable_http"
+      url: "https://guard.zero.ps/mcp"
+policy:
+  allow_implicit_invocation: true

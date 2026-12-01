@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "z": {
+      "type": "http",
+      "url": "https://guard.zero.ps/mcp"
+    }
+  }
+}

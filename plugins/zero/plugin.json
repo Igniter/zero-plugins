@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zero",
+  "version": "0.1.9",
+  "description": "Bring Zero contexts, plans, issues, rooms, and knowledge into ChatGPT and Codex.",
+  "author": {
+    "name": "Igniter Incorporated",
+    "email": "admin@igniter.com",
+    "url": "https://zero.ps"
+  },
+  "homepage": "https://zero.ps/connect",
+  "repository": "https://github.com/Igniter/zero-plugins",
+  "license": "UNLICENSED",
+  "keywords": ["zero", "coordination", "mcp", "knowledge"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Zero",
+        "shortDescription": "Use your Zero work in ChatGPT and Codex.",
+        "longDescription": "Connect ChatGPT and Codex to Zero's shared contexts, plans, issues, rooms, and knowledge through the authenticated Zero MCP server.",
+        "developerName": "Igniter Incorporated",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://zero.ps",
+        "privacyPolicyURL": "https://zero.ps/privacy",
+        "termsOfServiceURL": "https://zero.ps/terms",
+        "defaultPrompt": [
+          "Use Zero Engineering via the MCP.",
+          "Show my active Zero work.",
+          "Find this topic in Zero knowledge."
+        ],
+        "brandColor": "#16325A",
+        "composerIcon": "./assets/zero-mark-48.png",
+        "logo": "./assets/zero-mark-512.png"
+      }
+    }
+  }
+}

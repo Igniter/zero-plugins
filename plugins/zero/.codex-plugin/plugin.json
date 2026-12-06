@@ -1,6 +1,6 @@
 {
   "name": "zero",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Bring Zero contexts, plans, issues, rooms, and knowledge into ChatGPT and Codex.",
   "author": { "name": "Igniter Incorporated", "url": "https://zero.ps" },
   "homepage": "https://zero.ps/connect",

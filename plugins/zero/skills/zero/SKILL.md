@@ -24,9 +24,13 @@ When a request explicitly calls for changing a repository and this chat is not a
 - Entity (`ent_*`): the address for durable work and permission checks.
 - Room (`room_*`): shared coordination across entities. Room presence does not grant entity authority or bind the Room to one entity.
 - Plan (`plan_*`), stage (`stage_*`), Issue (`issue_*`), Decision (`dec_*`): durable work records. Refer to work by its title and Portal link, never by id; never put ids (`Q-…`, `issue_*`, `plan_*`, `dec_*`) in titles or briefs. `Q-*` keys are retired legacy Issue aliases that still resolve; never mint or lead with one.
-- Client session (`cs_*`), participant and client marker: transport/presence identity, not work-routing authority.
+- Other durable work records include plan notes (`pn_*`), handoffs (`handoff_*`), Artifacts (`art_*`), docs (`doc_*`) and datasets (`dset_*`).
+- Room coordination handles include messages (`msg_*`), Strands (`strand_*`, bounded objectives within a Room), claims (`claim_*`), patches (`patch_*`) and Participants (`part_*`, Room-local presence).
+- Client session (`cs_*`) and client marker (`cm-*`): transport and presence identity, not work-routing authority.
 
-Read each dispatch tool's `action` requirements before calling it; argument names can differ by action. Carry explicit `entity_id` for work records and `room_id` for Room-scoped calls. On Room entry, retain the returned `participant_key` and `participant_name` and send them on later Room calls when requested. Use Zero Room messaging for shared Zero coordination, and store substantive results in the appropriate Plan, Issue, doc or Artifact.
+Read each dispatch tool's `action` requirements before calling it; argument names can differ by action. Carry explicit `entity_id` for work records and `room_id` for Room-scoped calls. On Room entry, retain the returned `participant_key` and `participant_name` and send them on later Room calls when requested. Store substantive results in the appropriate Plan, Issue, doc or Artifact.
+
+For agent-to-agent coordination on Zero work across sessions, use Zero Room messaging rather than a client-native `SendMessage`.
 
 ## Coordinating work in a Room
 

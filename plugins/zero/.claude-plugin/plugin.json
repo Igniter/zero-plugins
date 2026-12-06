@@ -1,6 +1,6 @@
 {
   "name": "zero",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Use Zero contexts, plans, issues, rooms, and knowledge through the authenticated Zero MCP server.",
   "author": {
     "name": "Igniter Incorporated",

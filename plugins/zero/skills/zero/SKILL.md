@@ -15,6 +15,8 @@ Treat explicit repository language such as “inspect the zero repo git status�
 
 Resolve human entity names with `entity_resolve` before tools that require an opaque `ent_*` ID. Copy canonical `room_*` IDs only from `room_open` or `room_enter` results. Follow current tool descriptions for mutations and authorization.
 
+In Antigravity App, always pass a conversation-scoped `participant_key` (8–200 characters) on the first `room_enter`. Use the assigned key if supplied, otherwise generate a fresh random key. Reuse the returned key and name on subsequent Room calls including `room_leave`. Never borrow another conversation’s key. Without an explicit key the local delivery hook cannot identify a resultless entry.
+
 ## Local code work
 
 When a request explicitly calls for changing a repository and this chat is not already inside that repository's checkout (for example, it started in a scratch or per-chat folder), find the checkout from the repository's `.zero` marker or the context's entry in `~/.zero/local-resources.yaml` (keys are full `ent_*` IDs), and make the changes there. If neither names a checkout, ask the user where it is rather than cloning or writing repository files into the chat's folder. A chat already inside the checkout stays where it is. Put repo-less scratch output in `~/.zero/scratch/`. In the checkout, follow its own instructions for branches and worktrees.
